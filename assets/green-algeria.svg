@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" fill="none">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1200" y2="280"><stop stop-color="#102D2A"/><stop offset="1" stop-color="#1A5041"/></linearGradient><linearGradient id="land" x1="760" y1="30" x2="1070" y2="250"><stop stop-color="#76E0A9"/><stop offset="1" stop-color="#2A9F84"/></linearGradient></defs>
+  <rect width="1200" height="280" rx="18" fill="url(#g)"/><circle cx="1020" cy="125" r="220" fill="#75E2AC" fill-opacity=".06"/>
+  <text x="48" y="56" fill="#88E6B7" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">MAPPING A GREENER FUTURE</text>
+  <text x="46" y="112" fill="#F3FBF5" font-family="Arial,sans-serif" font-size="36" font-weight="700">Green Algeria</text>
+  <text x="48" y="151" fill="#C0D9CD" font-family="Arial,sans-serif" font-size="16">Environmental data, community reports, and interactive GIS.</text>
+  <rect x="48" y="188" width="430" height="48" rx="24" fill="#F3FBF5" fill-opacity=".09" stroke="#B9EBD0" stroke-opacity=".24"/>
+  <circle cx="75" cy="212" r="7" fill="#7AE2AC"/><text x="94" y="217" fill="#DBF1E5" font-family="Arial,sans-serif" font-size="13">React</text><circle cx="161" cy="212" r="3" fill="#87A999"/><text x="178" y="217" fill="#DBF1E5" font-family="Arial,sans-serif" font-size="13">Leaflet GIS</text><circle cx="271" cy="212" r="3" fill="#87A999"/><text x="288" y="217" fill="#DBF1E5" font-family="Arial,sans-serif" font-size="13">Python APIs</text>
+  <path d="M720 47L791 31L862 50L920 34L1002 53L1079 40L1143 71L1129 111L1163 145L1136 190L1095 201L1068 240L1009 223L971 242L921 211L872 220L836 188L789 181L778 140L736 125L750 90Z" fill="url(#land)" fill-opacity=".86" stroke="#B0F0CB" stroke-opacity=".72" stroke-width="2"/>
+  <path d="M806 67L843 103L825 146L876 163L921 127L955 168L1006 106L1042 149L1101 88M825 146L789 181M876 163L872 220M921 127L921 211M1006 106L1009 223M1042 149L1068 240" stroke="#E0F7E9" stroke-opacity=".46" stroke-width="2"/>
+  <g fill="#F8D878" stroke="#173B31" stroke-width="3"><circle cx="843" cy="103" r="7"/><circle cx="921" cy="127" r="7"/><circle cx="1006" cy="106" r="7"/><circle cx="1042" cy="149" r="7"/><circle cx="876" cy="163" r="7"/></g>
+  <text x="783" y="264" fill="#C4E4D2" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.5">MAP  ·  REPORT  ·  PROTECT</text>
+</svg>

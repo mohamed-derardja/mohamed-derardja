@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="40" y1="20" x2="1160" y2="330" gradientUnits="userSpaceOnUse"><stop stop-color="#F1F8F7"/><stop offset="1" stop-color="#F2F1FF"/></linearGradient>
+    <linearGradient id="line" x1="745" y1="65" x2="1090" y2="270" gradientUnits="userSpaceOnUse"><stop stop-color="#087E70"/><stop offset="1" stop-color="#6355D8"/></linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <circle cx="1030" cy="40" r="180" fill="#4DE0C1" fill-opacity=".12"/>
+  <circle cx="1130" cy="290" r="140" fill="#8A7CFF" fill-opacity=".12"/>
+  <path d="M760 265C820 250 816 155 870 156C924 157 902 250 960 245C1018 240 997 95 1052 92C1107 89 1086 192 1150 169" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M780 286H1145" stroke="#243044" stroke-opacity=".16"/>
+  <circle cx="870" cy="156" r="7" fill="#087E70"/><circle cx="960" cy="245" r="7" fill="#287F9B"/><circle cx="1052" cy="92" r="7" fill="#6355D8"/>
+  <text x="70" y="72" fill="#087E70" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">MOHAMED DERARDJA  /  SOFTWARE &amp; SECURITY</text>
+  <text x="66" y="155" fill="#172235" font-family="Arial,sans-serif" font-size="54" font-weight="700">Build useful things.</text>
+  <text x="66" y="218" fill="#172235" font-family="Arial,sans-serif" font-size="54" font-weight="700">Make them safer.</text>
+  <text x="70" y="275" fill="#536277" font-family="Arial,sans-serif" font-size="20">Full-stack developer  ·  Computer Science student  ·  Lille, France</text>
+</svg>

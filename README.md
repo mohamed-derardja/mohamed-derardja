@@ -1,42 +1,62 @@
-# Mohamed Derardja
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="Mohamed Derardja — Full-stack developer focused on secure software">
+  </picture>
+  <br><br>
+  <a href="https://www.mohamedderardja.me/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/mohamed-derardja/">LinkedIn</a> ·
+  <a href="mailto:mohamed.derardja.etu@univ-lille.fr">Email</a>
+</div>
 
-**Computer Science student focused on full-stack development and application security.**
+<br>
 
-I build web applications and security-focused tools, from role-based platforms and real-time dashboards to hands-on cybersecurity labs. I'm currently studying Computer Science at the University of Lille and looking for internship opportunities in software development and application security.
+## Selected work
 
-[Portfolio](https://www.mohamedderardja.me/) | [LinkedIn](https://www.linkedin.com/in/mohamed-derardja/) | [Email](mailto:mohamed.derardja.etu@univ-lille.fr)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mohamed-derardja/obsidianguard">
+        <img src="assets/obsidianguard.svg" width="100%" alt="ObsidianGuard security telemetry dashboard illustration">
+      </a>
+      <h3><a href="https://github.com/mohamed-derardja/obsidianguard">ObsidianGuard</a></h3>
+      <p>Real-time security telemetry, honeypot feeds, and automated IP mitigation in one dashboard.</p>
+      <sub>Node.js · Express · WebSockets · Chart.js</sub><br>
+      <a href="https://obsidianguard.vercel.app/">Live demo</a> · <a href="https://github.com/mohamed-derardja/obsidianguard">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mohamed-derardja/optistage">
+        <img src="assets/optistage.svg" width="100%" alt="OptiStage internship management platform illustration">
+      </a>
+      <h3><a href="https://github.com/mohamed-derardja/optistage">OptiStage</a></h3>
+      <p>A role-based portal for internships and final-year projects, from placement to evaluation.</p>
+      <sub>React · Express · MongoDB · JWT</sub><br>
+      <a href="https://optistage-fgdq.vercel.app/">Live demo</a> · <a href="https://github.com/mohamed-derardja/optistage">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/mohamed-derardja/algeria-green">
+        <img src="assets/green-algeria.svg" width="100%" alt="Green Algeria environmental mapping platform illustration">
+      </a>
+      <h3><a href="https://github.com/mohamed-derardja/algeria-green">Green Algeria</a></h3>
+      <p>An environmental mapping platform bringing together interactive GIS, community reports, satellite data, and forestry analytics.</p>
+      <sub>React · Leaflet · Python · APIs</sub><br>
+      <a href="https://algeria-green.vercel.app/">Live demo</a> · <a href="https://github.com/mohamed-derardja/algeria-green">Source</a>
+    </td>
+  </tr>
+</table>
 
-## Featured work
+## What I build
 
-### [ObsidianGuard](https://github.com/mohamed-derardja/obsidianguard)
-Real-time security telemetry dashboard with WebSocket event tracking, honeypot feeds, automated IP blocking, and vulnerability visualizations.
+| Secure web apps | Real-time systems | Practical security |
+|:--|:--|:--|
+| React, TypeScript, Node.js, REST APIs | WebSockets, event dashboards, data visualisation | Authentication, access control, security labs |
 
-**Stack:** Node.js | Express | WebSockets | Chart.js  
-[Live demo](https://obsidianguard.vercel.app/)
+<br>
 
-### [OptiStage](https://github.com/mohamed-derardja/optistage)
-Internship and final-project portal for students, instructors, and companies, with role-based access, defense scheduling, and PDF evaluations.
-
-**Stack:** React | Express | MongoDB | JWT  
-[Live demo](https://optistage-fgdq.vercel.app/)
-
-### [Green Algeria](https://github.com/mohamed-derardja/algeria-green)
-Environmental mapping platform combining interactive GIS maps, community reporting, satellite data, and forestry analytics.
-
-**Stack:** React | Leaflet | Python | APIs  
-[Live demo](https://algeria-green.vercel.app/)
-
-## Areas I work in
-
-- **Frontend:** React, TypeScript, responsive interfaces
-- **Backend:** Node.js, Express, Python, REST APIs, WebSockets
-- **Security:** secure authentication, access control, web security, CTF labs
-- **Data & tooling:** MongoDB, PostgreSQL, Git, Linux, CI/CD
-
-## A little more
-
-- Computer Science student at the University of Lille
-- Previously studied cybersecurity at University of Batna 2
-- Interested in secure software, practical security education, and useful products
-
-For more projects and details, visit [mohamedderardja.me](https://www.mohamedderardja.me/).
+<div align="center">
+  <b>Computer Science · University of Lille</b><br>
+  Full-stack development with an application-security mindset<br><br>
+  <a href="https://www.mohamedderardja.me/">More about me and my work →</a>
+</div>

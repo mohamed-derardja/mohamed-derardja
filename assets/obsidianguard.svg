@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" fill="none">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="900" y2="300"><stop stop-color="#101A2D"/><stop offset="1" stop-color="#20345A"/></linearGradient><linearGradient id="a" x1="120" y1="60" x2="780" y2="245"><stop stop-color="#39D9C1"/><stop offset="1" stop-color="#7B8CFF"/></linearGradient></defs>
+  <rect width="900" height="300" rx="18" fill="url(#g)"/><circle cx="745" cy="110" r="130" fill="#4DE0C1" fill-opacity=".08"/>
+  <text x="42" y="52" fill="#55DCC7" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">LIVE THREAT TELEMETRY</text>
+  <text x="42" y="98" fill="#F4F7FB" font-family="Arial,sans-serif" font-size="31" font-weight="700">ObsidianGuard</text>
+  <text x="42" y="126" fill="#B6C5D8" font-family="Arial,sans-serif" font-size="15">See the signal. Respond to the threat.</text>
+  <rect x="42" y="160" width="355" height="94" rx="12" fill="#0B1424" stroke="#314366"/>
+  <path d="M60 224L105 207L145 218L190 183L233 194L277 171L326 188L376 166" stroke="url(#a)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 236H376M60 206H376M60 176H376" stroke="#B6C5D8" stroke-opacity=".12"/>
+  <rect x="425" y="76" width="425" height="178" rx="14" fill="#0B1424" stroke="#314366"/>
+  <text x="450" y="108" fill="#9EAFC5" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">EVENT STREAM</text>
+  <circle cx="458" cy="137" r="5" fill="#FF637D"/><text x="475" y="142" fill="#D9E3F0" font-family="Arial,sans-serif" font-size="13">Honeypot alert · suspicious login burst</text>
+  <circle cx="458" cy="173" r="5" fill="#F9C66B"/><text x="475" y="178" fill="#D9E3F0" font-family="Arial,sans-serif" font-size="13">Traffic anomaly · rule review queued</text>
+  <circle cx="458" cy="209" r="5" fill="#48DCC1"/><text x="475" y="214" fill="#D9E3F0" font-family="Arial,sans-serif" font-size="13">Response · automated IP mitigation</text>
+</svg>

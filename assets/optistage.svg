@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" fill="none">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="900" y2="300"><stop stop-color="#112B3D"/><stop offset="1" stop-color="#15515B"/></linearGradient><linearGradient id="a" x1="520" y1="65" x2="820" y2="250"><stop stop-color="#54E0C4"/><stop offset="1" stop-color="#82C9FF"/></linearGradient></defs>
+  <rect width="900" height="300" rx="18" fill="url(#g)"/><circle cx="780" cy="25" r="150" fill="#5DE5CA" fill-opacity=".08"/>
+  <text x="42" y="52" fill="#6CE2CF" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">INTERNSHIP &amp; PROJECT PORTAL</text>
+  <text x="42" y="98" fill="#F4F7FB" font-family="Arial,sans-serif" font-size="31" font-weight="700">OptiStage</text>
+  <text x="42" y="126" fill="#B9CBD5" font-family="Arial,sans-serif" font-size="15">One clear journey from placement to evaluation.</text>
+  <rect x="42" y="158" width="255" height="96" rx="12" fill="#F5FAFC" fill-opacity=".95"/>
+  <text x="62" y="184" fill="#496276" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1">MY INTERNSHIP</text>
+  <rect x="62" y="197" width="136" height="8" rx="4" fill="#DDE8EC"/><rect x="62" y="197" width="99" height="8" rx="4" fill="#25A995"/>
+  <text x="62" y="231" fill="#24394A" font-family="Arial,sans-serif" font-size="12" font-weight="700">Evaluation scheduled</text>
+  <rect x="322" y="76" width="528" height="178" rx="14" fill="#F5FAFC" fill-opacity=".96"/>
+  <text x="347" y="106" fill="#496276" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">ROLE-BASED WORKSPACE</text>
+  <rect x="347" y="125" width="145" height="105" rx="9" fill="#E5F4F1"/><rect x="510" y="125" width="145" height="105" rx="9" fill="#EAF0FC"/><rect x="673" y="125" width="151" height="105" rx="9" fill="#F4EFFC"/>
+  <circle cx="370" cy="150" r="8" fill="#1F9F8E"/><text x="386" y="154" fill="#294358" font-family="Arial,sans-serif" font-size="12" font-weight="700">Student</text><text x="362" y="184" fill="#61768A" font-family="Arial,sans-serif" font-size="11">Track progress</text><text x="362" y="202" fill="#61768A" font-family="Arial,sans-serif" font-size="11">Submit documents</text>
+  <circle cx="533" cy="150" r="8" fill="#5878D8"/><text x="549" y="154" fill="#294358" font-family="Arial,sans-serif" font-size="12" font-weight="700">Instructor</text><text x="525" y="184" fill="#61768A" font-family="Arial,sans-serif" font-size="11">Plan defenses</text><text x="525" y="202" fill="#61768A" font-family="Arial,sans-serif" font-size="11">Review evaluations</text>
+  <circle cx="696" cy="150" r="8" fill="#9C6CCB"/><text x="712" y="154" fill="#294358" font-family="Arial,sans-serif" font-size="12" font-weight="700">Company</text><text x="688" y="184" fill="#61768A" font-family="Arial,sans-serif" font-size="11">Manage placements</text><text x="688" y="202" fill="#61768A" font-family="Arial,sans-serif" font-size="11">Follow candidates</text>
+</svg>
