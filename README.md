@@ -181,7 +181,7 @@ const mohamed = {
       <a href="https://algeria-green.vercel.app">Live Demo</a> · <a href="https://github.com/mohamed-derardja/algeria_green">Repository</a>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Zinou-web/ZM-auto-final-edition">
+      <a href="https://github.com/mohamed-derardja/zm-auto-final">
         <img src="./assets/zm-auto.png" width="100%" alt="ZM Auto — Android App Screenshots" />
       </a>
       <br/>
@@ -189,12 +189,12 @@ const mohamed = {
       <br/>
       <sub>Car rental Android app built with Kotlin, Jetpack Compose &amp; Material 3.</sub>
       <br/>
-      <a href="https://github.com/Zinou-web/ZM-auto-final-edition">Repository</a>
+      <a href="https://github.com/mohamed-derardja/zm-auto-final">Repository</a>
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center" valign="top">
-      <a href="https://github.com/Abdelfatah10/Swift-Triage--Frontend">
+      <a href="https://swift-triage.vercel.app/">
         <img src="./assets/swift-triage.png" width="100%" alt="Swift Triage — Interactive Male Anatomy Injury Map (Front & Back)" />
       </a>
       <br/>
@@ -202,7 +202,7 @@ const mohamed = {
       <br/>
       <sub>Multilingual (EN/FR/AR) emergency triage web app with side-by-side anterior &amp; posterior interactive anatomy injury mapping and general symptoms.</sub>
       <br/>
-      <a href="https://github.com/Abdelfatah10/Swift-Triage--Frontend">Frontend Repo</a> · <a href="https://github.com/Abdelfatah10/Hackathon-Pixel2_Swift_Triage">Backend Repo</a>
+      <a href="https://swift-triage.vercel.app/">Live Demo</a> · <a href="https://github.com/mohamed-derardja/swift-triage">Frontend Repo</a> · <a href="https://github.com/Abdelfatah10/Hackathon-Pixel2_Swift_Triage">Backend Repo</a>
     </td>
   </tr>
 </table>
