@@ -24,6 +24,9 @@
 </p>
 
 <p>
+  <a href="https://www.mohamedderardja.cv">
+    <img src="https://img.shields.io/badge/Interactive%20CV-mohamedderardja.cv-0ea5e9?style=flat-square&logo=readthedocs&logoColor=white" alt="Interactive CV" />
+  </a>
   <a href="https://mohamedderardja.me">
     <img src="https://img.shields.io/badge/Portfolio-mohamedderardja.me-6366f1?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio" />
   </a>
