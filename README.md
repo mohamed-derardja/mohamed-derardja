@@ -138,7 +138,7 @@ const mohamed = {
 ## <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="28" alt="Projects"> Flagship Projects
 
 <div align="center">
-  <sub>Live screenshots from deployed builds across cybersecurity, internship matching, and civic GIS.</sub>
+  <sub>Real screenshots from deployed web builds and native Android apps across cybersecurity, AI, civic GIS, and mobile.</sub>
 </div>
 
 <br/>
@@ -169,16 +169,27 @@ const mohamed = {
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <a href="https://algeria-green.vercel.app">
         <img src="./assets/green-algeria.png" width="100%" alt="Green Algeria — Live Screenshot" />
       </a>
       <br/>
       <strong>🌿 Green Algeria</strong>
       <br/>
-      <sub>Satellite telemetry, forest canopy diagnostics, and citizen-science monitoring across 58 wilayas.</sub>
+      <sub>Satellite telemetry, canopy diagnostics &amp; citizen science across 58 wilayas.</sub>
       <br/>
       <a href="https://algeria-green.vercel.app">Live Demo</a> · <a href="https://github.com/mohamed-derardja/algeria_green">Repository</a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Zinou-web/ZM-auto-final-edition">
+        <img src="./assets/zm-auto.png" width="100%" alt="ZM Auto — Android App Screenshots" />
+      </a>
+      <br/>
+      <strong>🚗 ZM Auto</strong>
+      <br/>
+      <sub>Car rental Android app built with Kotlin, Jetpack Compose &amp; Material 3.</sub>
+      <br/>
+      <a href="https://github.com/Zinou-web/ZM-auto-final-edition">Repository</a>
     </td>
   </tr>
 </table>
