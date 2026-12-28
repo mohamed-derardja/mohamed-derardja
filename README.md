@@ -213,22 +213,22 @@ const mohamed = {
 
 <div align="center">
   <a href="https://github.com/mohamed-derardja/ObsidianGuard_frontned">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=mohamed-derardja&repo=ObsidianGuard_frontned&theme=react&hide_border=true&bg_color=020617&title_color=38bdf8&text_color=e2e8f0&icon_color=22c55e" alt="ObsidianGuard Frontend" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=mohamed-derardja&repo=ObsidianGuard_frontned&theme=react&hide_border=true&bg_color=020617&title_color=38bdf8&text_color=e2e8f0&icon_color=22c55e" alt="ObsidianGuard Frontend" />
   </a>
   <a href="https://github.com/mohamed-derardja/GDG-Batna-Chatbot-challenge-final-version">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=mohamed-derardja&repo=GDG-Batna-Chatbot-challenge-final-version&theme=react&hide_border=true&bg_color=020617&title_color=38bdf8&text_color=e2e8f0&icon_color=22c55e" alt="GDG Chatbot Challenge" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=mohamed-derardja&repo=GDG-Batna-Chatbot-challenge-final-version&theme=react&hide_border=true&bg_color=020617&title_color=38bdf8&text_color=e2e8f0&icon_color=22c55e" alt="GDG Chatbot Challenge" />
   </a>
   <a href="https://github.com/mohamed-derardja/dev_challenge_gdg_yassir">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=mohamed-derardja&repo=dev_challenge_gdg_yassir&theme=react&hide_border=true&bg_color=020617&title_color=38bdf8&text_color=e2e8f0&icon_color=22c55e" alt="GDG Yassir Challenge" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=mohamed-derardja&repo=dev_challenge_gdg_yassir&theme=react&hide_border=true&bg_color=020617&title_color=38bdf8&text_color=e2e8f0&icon_color=22c55e" alt="GDG Yassir Challenge" />
   </a>
   <a href="https://github.com/mohamed-derardja/AI-Internship-Finder-devchallenge">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=mohamed-derardja&repo=AI-Internship-Finder-devchallenge&theme=react&hide_border=true&bg_color=020617&title_color=38bdf8&text_color=e2e8f0&icon_color=22c55e" alt="AI Internship Finder" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=mohamed-derardja&repo=AI-Internship-Finder-devchallenge&theme=react&hide_border=true&bg_color=020617&title_color=38bdf8&text_color=e2e8f0&icon_color=22c55e" alt="AI Internship Finder" />
   </a>
-  <a href="https://github.com/mohamed-derardja/optistage">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=mohamed-derardja&repo=optistage&theme=react&hide_border=true&bg_color=020617&title_color=38bdf8&text_color=e2e8f0&icon_color=22c55e" alt="OptiStage" />
+  <a href="https://github.com/mohamed-derardja/swift-triage">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=mohamed-derardja&repo=swift-triage&theme=react&hide_border=true&bg_color=020617&title_color=38bdf8&text_color=e2e8f0&icon_color=22c55e" alt="Swift Triage" />
   </a>
-  <a href="https://github.com/mohamed-derardja/zm-rental-car">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=mohamed-derardja&repo=zm-rental-car&theme=react&hide_border=true&bg_color=020617&title_color=38bdf8&text_color=e2e8f0&icon_color=22c55e" alt="ZM Rental Car" />
+  <a href="https://github.com/mohamed-derardja/zm-auto-final">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=mohamed-derardja&repo=zm-auto-final&theme=react&hide_border=true&bg_color=020617&title_color=38bdf8&text_color=e2e8f0&icon_color=22c55e" alt="ZM Auto" />
   </a>
 </div>
 
@@ -238,14 +238,14 @@ const mohamed = {
 ## <img src="https://media.giphy.com/media/cj87CxfRtrUifF3Riz/giphy.gif" width="28" alt="Analytics"> GitHub Analytics & Reach
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api?username=mohamed-derardja&show_icons=true&theme=react&hide_border=true&bg_color=020617&title_color=38bdf8&text_color=e2e8f0&icon_color=22c55e&rank_icon=github&ring_color=6366f1" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=mohamed-derardja&theme=react&hide_border=true&background=020617&ring=38bdf8&fire=22c55e&currStreakLabel=38bdf8&sideLabels=e2e8f0&dates=94a3b8&currStreakNum=22c55e&sideNums=6366f1" alt="GitHub streak" />
+  <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=mohamed-derardja&show_icons=true&theme=react&hide_border=true&bg_color=020617&title_color=38bdf8&text_color=e2e8f0&icon_color=22c55e&rank_icon=github&ring_color=6366f1" alt="GitHub stats" />
+  <img height="180" src="https://streak-stats.demolab.com?user=mohamed-derardja&theme=react&hide_border=true&background=020617&ring=38bdf8&fire=22c55e&currStreakLabel=38bdf8&sideLabels=e2e8f0&dates=94a3b8&currStreakNum=22c55e&sideNums=6366f1" alt="GitHub streak" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=mohamed-derardja&layout=donut-vertical&theme=react&hide_border=true&bg_color=020617&title_color=38bdf8&text_color=e2e8f0&langs_count=8" alt="Top languages" />
+  <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mohamed-derardja&layout=donut-vertical&theme=react&hide_border=true&bg_color=020617&title_color=38bdf8&text_color=e2e8f0&langs_count=8" alt="Top languages" />
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mohamed-derardja&theme=github_dark&utcOffset=1" alt="Productive time" />
 </div>
 
