@@ -192,6 +192,19 @@ const mohamed = {
       <a href="https://github.com/Zinou-web/ZM-auto-final-edition">Repository</a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/Abdelfatah10/Swift-Triage--Frontend">
+        <img src="./assets/swift-triage.png" width="100%" alt="Swift Triage — Interactive Male Anatomy Injury Map (Front & Back)" />
+      </a>
+      <br/>
+      <strong>🩺 Swift Triage</strong>
+      <br/>
+      <sub>Multilingual (EN/FR/AR) emergency triage web app with side-by-side anterior &amp; posterior interactive anatomy injury mapping and general symptoms.</sub>
+      <br/>
+      <a href="https://github.com/Abdelfatah10/Swift-Triage--Frontend">Frontend Repo</a> · <a href="https://github.com/Abdelfatah10/Hackathon-Pixel2_Swift_Triage">Backend Repo</a>
+    </td>
+  </tr>
 </table>
 
 <br/>
