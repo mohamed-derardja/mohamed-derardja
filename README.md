@@ -138,25 +138,50 @@ const mohamed = {
 ## <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="28" alt="Projects"> Flagship Projects
 
 <div align="center">
-  <sub>Highlighted builds across cybersecurity, internship management, and civic GIS.</sub>
+  <sub>Live screenshots from deployed builds across cybersecurity, internship matching, and civic GIS.</sub>
 </div>
 
 <br/>
 
-<div align="center">
-  <a href="https://github.com/mohamed-derardja/ObsidianGuard_frontned">
-    <img src="./assets/obsidianguard.svg" width="49%" alt="ObsidianGuard — Live Threat Telemetry" />
-  </a>
-  <a href="https://github.com/mohamed-derardja/optistage">
-    <img src="./assets/optistage.svg" width="49%" alt="OptiStage — Internship & Project Portal" />
-  </a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/mohamed-derardja/algeria_green">
-    <img src="./assets/green-algeria.svg" width="99%" alt="Green Algeria — Mapping a Greener Future" />
-  </a>
-</div>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://obsidian-guard-frontned.vercel.app">
+        <img src="./assets/obsidianguard.png" width="100%" alt="ObsidianGuard — Live Screenshot" />
+      </a>
+      <br/>
+      <strong>🛡️ ObsidianGuard</strong>
+      <br/>
+      <sub>AI-driven threat detection &amp; phishing prevention frontend.</sub>
+      <br/>
+      <a href="https://obsidian-guard-frontned.vercel.app">Live Demo</a> · <a href="https://github.com/mohamed-derardja/ObsidianGuard_frontned">Repository</a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://optistage-fgdq.vercel.app/">
+        <img src="./assets/optistage.png" width="100%" alt="OptiStage — Live Screenshot" />
+      </a>
+      <br/>
+      <strong>🎓 OptiStage</strong>
+      <br/>
+      <sub>AI-powered internship &amp; grant matching platform.</sub>
+      <br/>
+      <a href="https://optistage-fgdq.vercel.app/">Live Demo</a> · <a href="https://github.com/mohamed-derardja/optistage">Repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://algeria-green.vercel.app">
+        <img src="./assets/green-algeria.png" width="100%" alt="Green Algeria — Live Screenshot" />
+      </a>
+      <br/>
+      <strong>🌿 Green Algeria</strong>
+      <br/>
+      <sub>Satellite telemetry, forest canopy diagnostics, and citizen-science monitoring across 58 wilayas.</sub>
+      <br/>
+      <a href="https://algeria-green.vercel.app">Live Demo</a> · <a href="https://github.com/mohamed-derardja/algeria_green">Repository</a>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
