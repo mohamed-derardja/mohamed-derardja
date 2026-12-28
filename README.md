@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ═══════════════════ ANIMATED HEADER ═══════════════════ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,25:0f172a,55:0ea5e9,82:6366f1,100:22c55e&text=Mohamed%20Derardja&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Full-Stack%20%26%20Frontend%20Dev%20%20%E2%9A%A1%20%20Mobile%20Engineer%20%20%E2%9A%A1%20%20Hackathon%20Builder&descAlignY=58&descSize=17&descColor=cbd5e1" width="100%" alt="Mohamed Derardja header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,25:0f172a,55:0ea5e9,82:6366f1,100:22c55e&text=Mohamed%20Derardja&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Full-Stack%20Developer%20%20%E2%9A%A1%20%20Mobile%20Engineer%20%20%E2%9A%A1%20%20Hackathon%20Builder&descAlignY=58&descSize=17&descColor=cbd5e1" width="100%" alt="Mohamed Derardja header" />
 
 <!-- ═══════════════════ TYPING ANIMATION ═══════════════════ -->
 <a href="https://git.io/typing-svg">
